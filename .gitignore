@@ -1,0 +1,20 @@
+# Build results
+bin/
+obj/
+.vs/
+
+# Visual Studio cache/options
+.vscode/
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+
+# OS files
+.DS_Store
+Thumbs.db
