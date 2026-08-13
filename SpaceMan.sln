@@ -7,7 +7,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceMan", "SpaceMan.csproj
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp1", "BlazorApp1\BlazorApp1.csproj", "{60EA316A-6F85-4BA8-9307-492C465972C2}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp", "..\..\..\Desktop\wills-stuff\BlazorApp\BlazorApp.csproj", "{80283D95-1A0B-4D9B-BAFC-B2584AD28420}"
+Project("{GUID}") = "BlazorApp", "BlazorApp\BlazorApp.csproj", "{PROJECT-GUID}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
