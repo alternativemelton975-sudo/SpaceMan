@@ -24,11 +24,11 @@ jobs:
           dotnet-version: '8.0.x'
 
       - name: Restore
-        run: msbuild $env:Solution_Name /t:Restore /p:Configuration=$env:Configuration
+        run: dotnet restore $env:Solution_Name
 
       - name: Build
-        run: msbuild $env:Solution_Name /p:Configuration=$env:Configuration
+        run: dotnet build $env:Solution_Name --configuration $env:Configuration --no-restore
 
-      - name: Run tests
-        run: dotnet test $env:Solution_Name --configuration $env:Configuration
+      - name: Test
+        run: dotnet test $env:Solution_Name --configuration $env:Configuration --no-build
 
