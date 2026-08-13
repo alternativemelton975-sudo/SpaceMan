@@ -11,8 +11,8 @@ jobs:
     runs-on: windows-latest
 
     env:
+      Solution_Name: SpaceMan.sln   # ← FIXED
       Configuration: Release
-      Solution_Name: SpaceMan.sln   # ← CHANGE THIS TO YOUR REAL SOLUTION FILE
 
     steps:
       - name: Checkout repository
