@@ -11,7 +11,7 @@ jobs:
     runs-on: windows-latest
 
     env:
-      Solution_Name: SpaceMan.sln   # ← FIXED
+      Solution_Name: SpaceMan.sln
       Configuration: Release
 
     steps:
