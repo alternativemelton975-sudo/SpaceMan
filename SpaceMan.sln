@@ -5,7 +5,6 @@ VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpaceMan", "SpaceMan.csproj", "{A897C4F4-34F9-FC11-2E1C-1ACA1F47D356}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlazorApp1", "BlazorApp1\BlazorApp1.csproj", "{60EA316A-6F85-4BA8-9307-492C465972C2}"
 EndProject
 Project("{GUID}") = "BlazorApp", "BlazorApp\BlazorApp.csproj", "{PROJECT-GUID}"
 EndProject
